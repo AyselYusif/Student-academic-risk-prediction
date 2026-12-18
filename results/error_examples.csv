@@ -1,0 +1,7 @@
+failures,studytime,higher,schoolsup,Actual,Predicted,Score,Type
+0,1,yes,no,1,0,0.07609590971490135,FN
+0,4,no,no,1,0,0.09940480847388371,FN
+0,2,yes,no,1,0,0.1085811040383914,FN
+2,2,no,no,0,1,0.4513429654172548,FP
+1,1,no,no,0,1,0.41024018005753254,FP
+2,1,yes,no,0,1,0.37846058339326494,FP

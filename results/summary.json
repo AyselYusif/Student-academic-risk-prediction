@@ -1,0 +1,35 @@
+{
+  "eda": {
+    "raw_rows": 649,
+    "raw_cols": 33,
+    "train": 389,
+    "validation": 130,
+    "test": 130,
+    "train_positive": 60,
+    "validation_positive": 20,
+    "numeric": 9,
+    "categorical": 15,
+    "missing": 0,
+    "duplicates": 1
+  },
+  "winner": "Logistic regression",
+  "threshold": 0.15999999999999998,
+  "final": {
+    "AP": 0.3333981336722721,
+    "AUC": 0.7527272727272727,
+    "Precision": 0.35135135135135137,
+    "Recall": 0.65,
+    "F1": 0.45614035087719296,
+    "F2": 0.5555555555555556,
+    "Accuracy": 0.7615384615384615
+  },
+  "counts": {
+    "TN": 86,
+    "FP": 24,
+    "FN": 7,
+    "TP": 13
+  },
+  "sklearn": "1.8.0",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3"
+}
