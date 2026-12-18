@@ -1,6 +1,6 @@
 # %% [markdown]
 # # Predicting Academic Failure Risk in Secondary Education
-# **Student:** Aysel Yusifova | **Group:** [enter group number]
+# **Student:** Aysel Yusifova | **Group:** M666i5
 #
 # UCI Student Performance (Cortez, 2008), Portuguese-language course. https://doi.org/10.24432/C5TG7T (CC BY 4.0).
 # Run all cells in order in Python 3.11+ with numpy, pandas, scikit-learn and matplotlib. The included data file is used; if absent, it is downloaded from UCI. Outputs are saved in `results/`.

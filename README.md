@@ -3,6 +3,7 @@
 An end-to-end machine learning study for the **Artificial Intelligence and Machine Learning Models** course.
 
 **Student:** Aysel Yusifova  
+**Group:** M666i5  
 **Dataset:** UCI Student Performance (Portuguese language course)
 
 ## Overview
@@ -96,4 +97,4 @@ The original Portuguese-language CSV and variable descriptions are distributed u
 
 ## Academic integrity
 
-This is a study draft prepared with AI assistance. Verify and understand the experiments, complete the group information in the notebook/report, and follow your institution's individual-work and AI disclosure requirements before submission.
+This is a study draft prepared with AI assistance. Verify and understand the experiments, follow your institution's individual-work and AI disclosure requirements before submission.
